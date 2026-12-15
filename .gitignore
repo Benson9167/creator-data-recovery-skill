@@ -1,0 +1,8 @@
+﻿__pycache__/
+*.py[cod]
+profiles/
+*.xlsx
+raw_data.json
+selected.json
+recovery_summary.json
+.DS_Store
